@@ -2,6 +2,7 @@ import streamlit as st
 import pickle
 import pandas as pd
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 def recommend(movie):
     movie_index = movies[movies['title'] == movie].index[0]
@@ -17,6 +18,8 @@ movies_dict = pickle.load(open('moveis.pkl', 'rb'))
 movies = pd.DataFrame(movies_dict)
 similarity = pickle.load(open('similarity.pkl', 'rb'))
 =======
+=======
+>>>>>>> f15f4eb0a0f0f4806084f7a6547a16ab74d7dd94
 import requests
 
 
@@ -37,11 +40,15 @@ movies = pd.DataFrame(movies_dict)
 similarity = pickle.load(open('similarity.pkl','rb'))
 
 print(movies_dict)
+<<<<<<< HEAD
+>>>>>>> f15f4eb0a0f0f4806084f7a6547a16ab74d7dd94
+=======
 >>>>>>> f15f4eb0a0f0f4806084f7a6547a16ab74d7dd94
 
 st.title('Movie Recommender System')
 
 selected_movie = st.selectbox(
+<<<<<<< HEAD
 <<<<<<< HEAD
     'Select a movie to get recommendations',
     movies['title'].values
@@ -53,10 +60,16 @@ if st.button('Recommend'):
     for name in recommendations:
         st.info(name)
 =======
+=======
+>>>>>>> f15f4eb0a0f0f4806084f7a6547a16ab74d7dd94
     'Select an option',movies['title'].values)
 
 if st.button('Recommend'):
     recommendations = recommend(selected_movie)
     for i in recommendations:
+<<<<<<< HEAD
+     st.write(i)
+>>>>>>> f15f4eb0a0f0f4806084f7a6547a16ab74d7dd94
+=======
      st.write(i)
 >>>>>>> f15f4eb0a0f0f4806084f7a6547a16ab74d7dd94
